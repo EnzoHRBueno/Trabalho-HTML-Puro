@@ -1,0 +1,29 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    color: white;
+    background-image: url(img/Background.jpg);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: 100% 100%;
+}
+p{
+    background-color: rgba(0, 0, 0, 0.3);
+}
+div{
+    background-color: rgba(0, 0, 0, 0.3); 
+    color: red;
+}
+table, tr, td{
+    border: 1px solid;
+    background-color: rgba(0, 0, 0, 0.504);
+}
+ul{
+    line-height: 1.5;
+}
+ol{
+    line-height: 1.5;
+}
+.centerTable {
+    margin: 0px auto; 
+}
